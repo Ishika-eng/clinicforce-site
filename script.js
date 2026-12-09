@@ -2,7 +2,7 @@
   var shader = document.getElementById('heroShader');
   if (shader && window.ShaderArt) {
     window.ShaderArt(shader, shader.closest('.hero'), {
-      base: '#F7F4EE', accent: '#2a9a78', ink: '#0E2A26', intensity: 1, speed: 1, scale: 0.95
+      base: '#FBF8F2', accent: '#2a9a78', ink: '#9fc4b2', intensity: 1, speed: 1, scale: 0.95
     });
   }
 
