@@ -415,3 +415,11 @@ h1 em,h2 em,h3 em{background:linear-gradient(100deg,#C95A25,#E8743B);-webkit-bac
 
 .hero h1{font-size:clamp(40px,6vw,84px)}
 .fc-1{top:6%}.fc-3{top:64%}
+
+/* Section shader backgrounds */
+[data-shader]{position:relative;overflow:hidden}
+.shader-bg{position:absolute;inset:0;z-index:0;pointer-events:none;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 18%,#000 82%,transparent 100%);mask-image:linear-gradient(180deg,transparent 0,#000 18%,#000 82%,transparent 100%)}
+.shader-bg canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.security .shader-bg,.cta .shader-bg{-webkit-mask-image:none;mask-image:none}
+[data-shader]>.wrap,[data-shader]>.cta-card{position:relative;z-index:1}
+.cta[data-shader] .shader-bg{opacity:.8}

@@ -6,6 +6,23 @@
     });
   }
 
+  var PRESETS = {
+    warm:  { base: '#FFFFFF', accent: '#E8743B', ink: '#f6c9a8', intensity: 0.55, speed: 0.7, scale: 1.1 },
+    green: { base: '#F7F4EE', accent: '#2a9a78', ink: '#9fc4b2', intensity: 0.75, speed: 0.7, scale: 1.0 },
+    dark:  { base: '#0A2220', accent: '#2fb08c', ink: '#1d5a4c', intensity: 0.9, speed: 0.6, scale: 1.0 }
+  };
+  document.querySelectorAll('[data-shader]').forEach(function (sec) {
+    if (!window.ShaderArt) return;
+    var wrap = document.createElement('div');
+    wrap.className = 'shader-bg';
+    wrap.setAttribute('aria-hidden', 'true');
+    var cv = document.createElement('canvas');
+    cv.tabIndex = -1;
+    wrap.appendChild(cv);
+    sec.insertBefore(wrap, sec.firstChild);
+    window.ShaderArt(cv, sec, PRESETS[sec.getAttribute('data-shader')]);
+  });
+
   var nav = document.getElementById('nav');
   var toggle = document.getElementById('navToggle');
   var links = document.getElementById('navLinks');
