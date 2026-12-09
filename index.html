@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Clinicforce — Every patient. Every interaction. One connected system.</title>
+<meta name="description" content="Clinicforce connects patient management, appointments, medical records, prescriptions, billing and analytics in one secure system for modern clinics.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+  <symbol id="i-user-plus" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></symbol>
+  <symbol id="i-pill" viewBox="0 0 24 24"><path d="M10.5 20.5a5 5 0 0 1-7-7l10-10a5 5 0 0 1 7 7z"/><path d="m8.5 8.5 7 7"/></symbol>
+  <symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6M15.5 7.5l3 3"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></symbol>
+  <symbol id="i-folder" viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></symbol>
+  <symbol id="i-pencil" viewBox="0 0 24 24"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"/></symbol>
+  <symbol id="i-unlink" viewBox="0 0 24 24"><path d="m18.8 11.2 2.5-2.5a4 4 0 0 0-5.7-5.7l-2.5 2.5M5.2 12.8l-2.5 2.5a4 4 0 0 0 5.7 5.7l2.5-2.5M8 2v3M2 8h3M16 22v-3M22 16h-3"/></symbol>
+  <symbol id="i-steth" viewBox="0 0 24 24"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6 6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6 6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></symbol>
+  <symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+  <symbol id="i-repeat" viewBox="0 0 24 24"><path d="m17 1 4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m20 6-11 11-5-5"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+  <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 2h6M10 2v7L4 20a1 1 0 0 0 1 2h14a1 1 0 0 0 1-2l-6-11V2"/></symbol>
+  <symbol id="i-plug" viewBox="0 0 24 24"><path d="M12 22v-5M9 8V2M15 8V2M18 8v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8z"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="1"/><path d="M9 22v-4h6v4M8 6h.01M12 6h.01M16 6h.01M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M16 14h.01"/></symbol>
+  <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8l1 1.1L12 21l7.8-7.5 1-1.1a5.5 5.5 0 0 0 0-7.8z"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><path d="m22 8-6 4 6 4z"/><rect x="2" y="6" width="14" height="12" rx="2"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5V22h16"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></symbol>
+</svg>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="Clinicforce home">
+      <span class="brand-mark"><svg class="ic"><use href="#i-activity"/></svg></span>
+      Clinicforce
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#features">Features</a>
+      <a href="#screens">Product</a>
+      <a href="#security">Security</a>
+      <a href="#integrations">Integrations</a>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-primary btn-sm" href="#demo">Book a Demo</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false"><svg class="ic"><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"><canvas id="heroShader" tabindex="-1"></canvas></div>
+  <div class="wrap hero-copy">
+    <span class="eyebrow-pill"><span class="dot"></span> Connected clinic management</span>
+    <h1>Every patient. Every interaction. <em>One connected system.</em></h1>
+    <p class="lead">From the first appointment to the next follow-up, Clinicforce connects your team, your workflows and every patient's care story in one secure place.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary btn-lg" href="#demo">Book a Demo <svg class="ic"><use href="#i-arrow"/></svg></a>
+      <a class="btn btn-ghost btn-lg" href="#journey">See the patient journey</a>
+    </div>
+    <ul class="hero-trust">
+      <li><svg class="ic"><use href="#i-shield"/></svg> Role-based access</li>
+      <li><svg class="ic"><use href="#i-lock"/></svg> Encrypted records</li>
+      <li><svg class="ic"><use href="#i-list"/></svg> Full audit trail</li>
+    </ul>
+  </div>
+
+  <div class="wrap hero-visual reveal">
+    <div class="float-card fc-1"><span class="fc-ic teal"><svg class="ic"><use href="#i-bell"/></svg></span><div><b>Follow-up sent</b><small>Aarav Mehta · 22 Oct</small></div></div>
+    <div class="float-card fc-2"><span class="fc-ic blue"><svg class="ic"><use href="#i-pill"/></svg></span><div><b>Prescription e-signed</b><small>Dr. Shah · just now</small></div></div>
+    <div class="float-card fc-3"><span class="fc-ic navy"><svg class="ic"><use href="#i-check"/></svg></span><div><b>Check-in complete</b><small>Priya Nair · 09:30</small></div></div>
+
+    <div class="browser">
+      <div class="browser-bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg> app.clinicforce.com / overview</span></div>
+      <div class="app">
+        <aside class="side">
+          <div class="side-brand"><span class="brand-mark sm"><svg class="ic"><use href="#i-activity"/></svg></span> Clinicforce</div>
+          <a class="on"><svg class="ic"><use href="#i-home"/></svg> Overview</a>
+          <a><svg class="ic"><use href="#i-users"/></svg> Patients</a>
+          <a><svg class="ic"><use href="#i-calendar"/></svg> Appointments</a>
+          <a><svg class="ic"><use href="#i-file"/></svg> Records</a>
+          <a><svg class="ic"><use href="#i-pill"/></svg> Prescriptions</a>
+          <a><svg class="ic"><use href="#i-card"/></svg> Billing</a>
+          <a><svg class="ic"><use href="#i-chart"/></svg> Analytics</a>
+        </aside>
+        <div class="app-main">
+          <div class="app-top"><div><small>Tuesday, 15 October</small><h3>Good morning, Dr. Shah</h3></div><div class="searchbox"><svg class="ic"><use href="#i-search"/></svg> Search patients</div></div>
+          <div class="kpis">
+            <div class="kpi"><small>Appointments today</small><b>24</b><span class="up">+12%</span></div>
+            <div class="kpi"><small>Patients seen</small><b>18</b><span class="up">+8%</span></div>
+            <div class="kpi"><small>Follow-ups due</small><b>06</b><span class="dn">3 overdue</span></div>
+            <div class="kpi"><small>Revenue today</small><b>₹48k</b><span class="up">+5%</span></div>
+          </div>
+          <div class="app-grid">
+            <div class="panel">
+              <div class="panel-h"><b>Weekly clinic activity</b><span>Last 7 days</span></div>
+              <svg class="area" viewBox="0 0 400 140" preserveAspectRatio="none" aria-hidden="true">
+                <defs><linearGradient id="ag" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2f8f77" stop-opacity=".35"/><stop offset="1" stop-color="#2f8f77" stop-opacity="0"/></linearGradient></defs>
+                <path d="M0 110 C40 95 60 70 100 78 S170 105 210 70 S290 30 330 45 S380 25 400 20 V140 H0Z" fill="url(#ag)"/>
+                <path d="M0 110 C40 95 60 70 100 78 S170 105 210 70 S290 30 330 45 S380 25 400 20" fill="none" stroke="#1F6F5C" stroke-width="2.5" stroke-linecap="round"/>
+                <circle cx="330" cy="45" r="5" fill="#fff" stroke="#1F6F5C" stroke-width="2.5"/>
+              </svg>
+            </div>
+            <div class="panel">
+              <div class="panel-h"><b>Up next</b><span>Today</span></div>
+              <ul class="queue">
+                <li><span class="av a1">AM</span><div><b>Aarav Mehta</b><small>09:00 · Consultation</small></div><em class="tag teal">In room</em></li>
+                <li><span class="av a2">PN</span><div><b>Priya Nair</b><small>09:30 · Follow-up</small></div><em class="tag blue">Checked in</em></li>
+                <li><span class="av a3">RP</span><div><b>Rohan Patel</b><small>10:00 · New patient</small></div><em class="tag">Scheduled</em></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEM -->
+<section class="section problem" id="problem">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">The problem</span>
+      <h2>Care is connected.<br><em>Your tools should be, too.</em></h2>
+      <p>Disconnected software creates extra work between every patient interaction.</p>
+    </div>
+    <div class="pain-grid">
+      <article class="pain reveal"><span class="pain-ic"><svg class="ic"><use href="#i-folder"/></svg></span><h3>Scattered records</h3><p>The full patient story is spread across files, apps and inboxes.</p></article>
+      <article class="pain reveal"><span class="pain-ic"><svg class="ic"><use href="#i-pencil"/></svg></span><h3>Manual appointments</h3><p>Calls, calendars and double entries eat into the day.</p></article>
+      <article class="pain reveal"><span class="pain-ic"><svg class="ic"><use href="#i-bell"/></svg></span><h3>Missed follow-ups</h3><p>The next step gets lost in the handover.</p></article>
+      <article class="pain reveal"><span class="pain-ic"><svg class="ic"><use href="#i-unlink"/></svg></span><h3>Disconnected workflows</h3><p>Your team works harder to stay in sync.</p></article>
+    </div>
+    <p class="bring reveal">Bring it all <em>together.</em></p>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section class="section solution" id="solution">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Your solution</span>
+      <h2>One clinic.<br><em>One shared source of truth.</em></h2>
+      <p>Clinicforce brings patients, appointments, medical records, prescriptions, billing and analytics into a single connected system.</p>
+    </div>
+    <div class="hub reveal">
+      <svg class="hub-lines" viewBox="0 0 1000 440" preserveAspectRatio="none" aria-hidden="true">
+        <g fill="none" stroke="url(#hl)" stroke-width="1.5" stroke-dasharray="4 6">
+          <defs><linearGradient id="hl" x1="0" x2="1"><stop offset="0" stop-color="#2f8f77"/><stop offset="1" stop-color="#E8743B"/></linearGradient></defs>
+          <path d="M500 220 C380 220 330 70 190 70"/>
+          <path d="M500 220 C380 220 330 220 190 220"/>
+          <path d="M500 220 C380 220 330 370 190 370"/>
+          <path d="M500 220 C620 220 670 70 810 70"/>
+          <path d="M500 220 C620 220 670 220 810 220"/>
+          <path d="M500 220 C620 220 670 370 810 370"/>
+        </g>
+      </svg>
+      <div class="hub-core"><span class="pulse"></span><span class="pulse p2"></span><div class="core"><svg class="ic"><use href="#i-activity"/></svg><b>Clinicforce</b></div></div>
+      <div class="node n1"><svg class="ic"><use href="#i-users"/></svg> Patients</div>
+      <div class="node n2"><svg class="ic"><use href="#i-file"/></svg> Medical records</div>
+      <div class="node n3"><svg class="ic"><use href="#i-card"/></svg> Billing</div>
+      <div class="node n4"><svg class="ic"><use href="#i-calendar"/></svg> Appointments</div>
+      <div class="node n5"><svg class="ic"><use href="#i-pill"/></svg> Prescriptions</div>
+      <div class="node n6"><svg class="ic"><use href="#i-chart"/></svg> Analytics</div>
+    </div>
+  </div>
+</section>
+
+<!-- PATIENT JOURNEY -->
+<section class="journey" id="journey">
+  <div class="wrap">
+    <div class="sec-head center reveal light">
+      <span class="eyebrow">The patient journey</span>
+      <h2>Every step connected.<br><em>Nothing left behind.</em></h2>
+      <p>One continuous patient record, from the first booking to the ongoing care that follows.</p>
+    </div>
+    <ol class="steps">
+      <li class="step reveal"><span class="step-n">01</span><span class="step-ic"><svg class="ic"><use href="#i-calendar"/></svg></span><b>Appointment</b><small>Online or front desk booking</small></li>
+      <li class="step reveal"><span class="step-n">02</span><span class="step-ic"><svg class="ic"><use href="#i-user-plus"/></svg></span><b>Registration</b><small>Details captured once</small></li>
+      <li class="step reveal"><span class="step-n">03</span><span class="step-ic"><svg class="ic"><use href="#i-steth"/></svg></span><b>Consultation</b><small>History at the doctor's fingertips</small></li>
+      <li class="step reveal"><span class="step-n">04</span><span class="step-ic"><svg class="ic"><use href="#i-activity"/></svg></span><b>Diagnosis</b><small>Notes and reports in the record</small></li>
+      <li class="step reveal"><span class="step-n">05</span><span class="step-ic"><svg class="ic"><use href="#i-pill"/></svg></span><b>Prescription</b><small>Issued and shared instantly</small></li>
+      <li class="step reveal"><span class="step-n">06</span><span class="step-ic"><svg class="ic"><use href="#i-card"/></svg></span><b>Billing</b><small>Invoiced from the visit</small></li>
+      <li class="step reveal"><span class="step-n">07</span><span class="step-ic"><svg class="ic"><use href="#i-repeat"/></svg></span><b>Follow-up</b><small>Reminders sent automatically</small></li>
+    </ol>
+  </div>
+</section>
+
+<!-- PRODUCT SCREENS -->
+<section class="section screens" id="screens">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Product screens</span>
+      <h2>A clearer view<br><em>of your entire clinic.</em></h2>
+      <p>Purpose-built workspaces keep the right information close at hand.</p>
+    </div>
+
+    <div class="tabs reveal" role="tablist" aria-label="Product screens">
+      <button class="tab on" role="tab" aria-selected="true" data-tab="admin">Admin dashboard</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="patient">Patient profile</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="doctor">Doctor dashboard</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="calendar">Appointment calendar</button>
+    </div>
+
+    <div class="stage reveal">
+      <div class="browser big">
+        <div class="browser-bar"><i></i><i></i><i></i><span class="url"><svg class="ic"><use href="#i-lock"/></svg> app.clinicforce.com</span></div>
+
+        <!-- Admin -->
+        <div class="pane on" id="pane-admin">
+          <div class="pane-head"><div><small>Admin dashboard</small><h3>Your clinic at a glance</h3></div><span class="tag teal">Live</span></div>
+          <div class="kpis k4">
+            <div class="kpi"><small>Appointments</small><b>24</b><span class="up">+12%</span></div>
+            <div class="kpi"><small>New patients</small><b>7</b><span class="up">+3</span></div>
+            <div class="kpi"><small>Collections</small><b>₹1.2L</b><span class="up">+9%</span></div>
+            <div class="kpi"><small>No-show rate</small><b>4%</b><span class="up">−2%</span></div>
+          </div>
+          <div class="two">
+            <div class="panel"><div class="panel-h"><b>Revenue by week</b><span>This month</span></div>
+              <div class="bars"><i style="--h:42%"></i><i style="--h:58%"></i><i style="--h:50%"></i><i style="--h:72%"></i><i style="--h:64%"></i><i style="--h:86%"></i><i class="hl" style="--h:96%"></i></div>
+            </div>
+            <div class="panel"><div class="panel-h"><b>Visit mix</b><span>Today</span></div>
+              <div class="donut-wrap"><div class="donut"><span>24</span></div>
+                <ul class="legend"><li><i style="background:#2f8f77"></i>Consultations <b>14</b></li><li><i style="background:#E8743B"></i>Follow-ups <b>7</b></li><li><i style="background:#0E2A26"></i>Procedures <b>3</b></li></ul></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Patient -->
+        <div class="pane" id="pane-patient">
+          <div class="profile-head"><span class="av xl a1">AM</span><div><h3>Aarav Mehta</h3><small>34 · Male · ID CF-20481</small><div class="chips"><em class="tag teal">Active</em><em class="tag blue">Hypertension</em><em class="tag">Penicillin allergy</em></div></div></div>
+          <div class="ptabs"><span class="on">Overview</span><span>History</span><span>Prescriptions</span><span>Reports</span><span>Billing</span></div>
+          <div class="two">
+            <div class="panel"><div class="panel-h"><b>Vitals</b><span>15 Oct</span></div>
+              <div class="vitals"><div><small>BP</small><b>128/82</b></div><div><small>Pulse</small><b>76 bpm</b></div><div><small>Weight</small><b>74 kg</b></div><div><small>SpO₂</small><b>98%</b></div></div></div>
+            <div class="panel"><div class="panel-h"><b>Care timeline</b><span>Recent</span></div>
+              <ul class="timeline"><li><i></i><b>Consultation</b><small>15 Oct · Dr. Shah</small></li><li><i></i><b>Blood panel reviewed</b><small>10 Oct</small></li><li><i class="future"></i><b>Follow-up scheduled</b><small>22 Oct</small></li></ul></div>
+          </div>
+        </div>
+
+        <!-- Doctor -->
+        <div class="pane" id="pane-doctor">
+          <div class="pane-head"><div><small>Doctor dashboard</small><h3>Good morning, Dr. Shah</h3></div><span class="tag blue">8 patients today</span></div>
+          <div class="kpis k3">
+            <div class="kpi"><small>My appointments</small><b>08</b></div>
+            <div class="kpi"><small>Reports to review</small><b>03</b></div>
+            <div class="kpi"><small>Care plans due</small><b>02</b></div>
+          </div>
+          <div class="two">
+            <div class="panel"><div class="panel-h"><b>Today's queue</b><span>Live</span></div>
+              <ul class="queue">
+                <li><span class="av a1">AM</span><div><b>Aarav Mehta</b><small>Consultation · Room 2</small></div><em class="tag teal">In room</em></li>
+                <li><span class="av a2">PN</span><div><b>Priya Nair</b><small>Follow-up</small></div><em class="tag blue">Waiting</em></li>
+                <li><span class="av a3">RP</span><div><b>Rohan Patel</b><small>New patient</small></div><em class="tag">10:00</em></li>
+              </ul></div>
+            <div class="panel"><div class="panel-h"><b>Needs your attention</b><span>3</span></div>
+              <ul class="todo"><li><svg class="ic"><use href="#i-file"/></svg> Review blood panel · A. Mehta</li><li><svg class="ic"><use href="#i-pill"/></svg> Sign prescription · P. Nair</li><li><svg class="ic"><use href="#i-image"/></svg> X-ray report ready · R. Patel</li></ul></div>
+          </div>
+        </div>
+
+        <!-- Calendar -->
+        <div class="pane" id="pane-calendar">
+          <div class="pane-head"><div><small>Appointment calendar</small><h3>Your week, clearly planned</h3></div><span class="tag">14–19 Oct</span></div>
+          <div class="cal">
+            <div class="cal-h"></div><div class="cal-h">Mon</div><div class="cal-h">Tue</div><div class="cal-h">Wed</div><div class="cal-h">Thu</div><div class="cal-h">Fri</div>
+            <div class="cal-t">09:00</div><div class="cal-c"><span class="ev teal">Consult</span></div><div class="cal-c"><span class="ev blue">Follow-up</span></div><div class="cal-c"></div><div class="cal-c"><span class="ev navy">Procedure</span></div><div class="cal-c"><span class="ev teal">Consult</span></div>
+            <div class="cal-t">10:00</div><div class="cal-c"><span class="ev blue">Follow-up</span></div><div class="cal-c"><span class="ev teal">Consult</span></div><div class="cal-c"><span class="ev teal">Consult</span></div><div class="cal-c"></div><div class="cal-c"><span class="ev blue">Follow-up</span></div>
+            <div class="cal-t">11:00</div><div class="cal-c"></div><div class="cal-c"><span class="ev navy">Procedure</span></div><div class="cal-c"><span class="ev blue">Follow-up</span></div><div class="cal-c"><span class="ev teal">Consult</span></div><div class="cal-c"></div>
+            <div class="cal-t">12:00</div><div class="cal-c"><span class="ev teal">Consult</span></div><div class="cal-c"></div><div class="cal-c"><span class="ev teal">Consult</span></div><div class="cal-c"><span class="ev blue">Follow-up</span></div><div class="cal-c"><span class="ev navy">Procedure</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- One patient -->
+    <div class="onepatient reveal">
+      <div class="sec-head center">
+        <span class="eyebrow">One patient, complete picture</span>
+        <h3 class="h3-big">Everything about a patient,<br><em>in a single profile.</em></h3>
+        <p>Appointments, history, prescriptions, reports and follow-ups all belong to the same story, in one unified view built for care.</p>
+      </div>
+      <div class="orbit">
+        <div class="orbit-core"><span class="av xl a1">AM</span><b>Aarav Mehta</b><small>CF-20481</small></div>
+        <div class="o-card oc1"><span class="o-ic"><svg class="ic"><use href="#i-calendar"/></svg></span><b>Appointments</b><small>15 Oct · Consultation</small></div>
+        <div class="o-card oc2"><span class="o-ic"><svg class="ic"><use href="#i-file"/></svg></span><b>History</b><small>Allergies and past visits</small></div>
+        <div class="o-card oc3"><span class="o-ic"><svg class="ic"><use href="#i-pill"/></svg></span><b>Prescriptions</b><small>Current care plan</small></div>
+        <div class="o-card oc4"><span class="o-ic"><svg class="ic"><use href="#i-image"/></svg></span><b>Reports</b><small>Blood panel · Reviewed</small></div>
+        <div class="o-card oc5"><span class="o-ic"><svg class="ic"><use href="#i-repeat"/></svg></span><b>Follow-ups</b><small>22 Oct · Scheduled</small></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section features" id="features">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Features</span>
+      <h2>Less administration.<br><em>More room for care.</em></h2>
+      <p>Six connected pillars that support a smoother day for everyone.</p>
+    </div>
+    <div class="feat-grid">
+      <article class="feat reveal">
+        <div class="feat-vis v-patients"><span class="av a1">AM</span><span class="av a2">PN</span><span class="av a3">RP</span><span class="av a4">SK</span><span class="plus">+2k</span></div>
+        <span class="feat-ic"><svg class="ic"><use href="#i-users"/></svg></span>
+        <h3>Patient Management</h3><p>Know the person, not just the appointment. Every profile, contact and consent in one searchable place.</p>
+      </article>
+      <article class="feat reveal">
+        <div class="feat-vis v-appts"><div class="slot s1">09:00 <b>Consult</b></div><div class="slot s2">09:30 <b>Follow-up</b></div><div class="slot s3">10:00 <b>New patient</b></div></div>
+        <span class="feat-ic"><svg class="ic"><use href="#i-calendar"/></svg></span>
+        <h3>Appointments</h3><p>Calm calendars and instant booking, with reminders that cut no-shows without extra calls.</p>
+      </article>
+      <article class="feat reveal">
+        <div class="feat-vis v-records"><div class="doc"><i></i><i></i><i class="s"></i></div><div class="doc d2"><i></i><i class="s"></i><i></i></div></div>
+        <span class="feat-ic"><svg class="ic"><use href="#i-file"/></svg></span>
+        <h3>Medical Records</h3><p>Make decisions with the full history: notes, allergies, vitals and reports in one timeline.</p>
+      </article>
+      <article class="feat reveal">
+        <div class="feat-vis v-rx"><div class="rx"><svg class="ic"><use href="#i-pill"/></svg><div><b>Amlodipine 5 mg</b><small>1 tablet · once daily</small></div><em class="tag teal">Signed</em></div></div>
+        <span class="feat-ic"><svg class="ic"><use href="#i-pill"/></svg></span>
+        <h3>Prescriptions &amp; Reports</h3><p>Move the care plan forward. Issue prescriptions, attach reports and share them with patients instantly.</p>
+      </article>
+      <article class="feat reveal">
+        <div class="feat-vis v-bill"><div class="inv"><small>Invoice #1042</small><b>₹1,800</b><div class="pbar"><i></i></div><em class="tag teal">Paid</em></div></div>
+        <span class="feat-ic"><svg class="ic"><use href="#i-card"/></svg></span>
+        <h3>Billing</h3><p>Invoice straight from the visit. Track payments, dues and insurance without re-entering a thing.</p>
+      </article>
+      <article class="feat reveal">
+        <div class="feat-vis v-an"><svg viewBox="0 0 220 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 62 C30 58 40 30 70 36 S120 66 150 34 S200 14 220 10" fill="none" stroke="#2f8f77" stroke-width="3" stroke-linecap="round"/><path d="M0 70 C40 66 70 56 110 54 S180 44 220 40" fill="none" stroke="#E8743B" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 7"/></svg></div>
+        <span class="feat-ic"><svg class="ic"><use href="#i-chart"/></svg></span>
+        <h3>Analytics &amp; Automation</h3><p>See what needs attention sooner. Automate reminders and follow-ups, and watch the numbers that matter.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ROLES -->
+<section class="section roles" id="roles">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Roles</span>
+      <h2>One team.<br><em>The right view for everyone.</em></h2>
+      <p>Each person gets a workspace built for their day.</p>
+    </div>
+    <div class="role-grid">
+      <article class="role reveal"><span class="role-ic"><svg class="ic"><use href="#i-building"/></svg></span><h3>Admin</h3><p>Oversee clinic operations, billing and performance.</p><ul><li>Clinic-wide analytics</li><li>Staff and permissions</li></ul></article>
+      <article class="role reveal"><span class="role-ic"><svg class="ic"><use href="#i-steth"/></svg></span><h3>Doctor</h3><p>Review history, document consultations and prescribe.</p><ul><li>Today's queue</li><li>One-tap prescriptions</li></ul></article>
+      <article class="role reveal"><span class="role-ic"><svg class="ic"><use href="#i-clipboard"/></svg></span><h3>Front desk</h3><p>Manage bookings, registration and check-in with ease.</p><ul><li>Live calendar</li><li>Fast registration</li></ul></article>
+      <article class="role reveal"><span class="role-ic"><svg class="ic"><use href="#i-heart"/></svg></span><h3>Patient</h3><p>Stay informed about visits, reports and next steps.</p><ul><li>Reminders</li><li>Reports and prescriptions</li></ul></article>
+    </div>
+  </div>
+</section>
+
+<!-- SECURITY -->
+<section class="security" id="security">
+  <div class="sec-glow" aria-hidden="true"></div>
+  <div class="wrap sec-grid">
+    <div class="sec-copy reveal">
+      <span class="eyebrow on-dark">Security</span>
+      <h2>Patient trust is at the heart of <em>every interaction.</em></h2>
+      <p>Sensitive patient information deserves serious protection. Clinicforce is built so the right people see the right data, and every action is accountable.</p>
+      <a class="btn btn-light" href="#demo">Talk to us about security <svg class="ic"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="shield-wrap reveal" aria-hidden="true">
+      <div class="shield"><svg class="ic"><use href="#i-shield"/></svg></div>
+      <span class="ring r1"></span><span class="ring r2"></span><span class="ring r3"></span>
+    </div>
+  </div>
+  <div class="wrap sec-cards">
+    <article class="scard reveal"><span class="s-ic"><svg class="ic"><use href="#i-users"/></svg></span><h3>Role-based access</h3><p>Give each team member access appropriate to their responsibilities.</p></article>
+    <article class="scard reveal"><span class="s-ic"><svg class="ic"><use href="#i-lock"/></svg></span><h3>Encryption</h3><p>Protect sensitive information in transit and at rest.</p></article>
+    <article class="scard reveal"><span class="s-ic"><svg class="ic"><use href="#i-list"/></svg></span><h3>Audit trails</h3><p>Maintain visibility into who accessed or changed patient information.</p></article>
+    <article class="scard reveal"><span class="s-ic"><svg class="ic"><use href="#i-eye"/></svg></span><h3>Privacy</h3><p>Keep patient information within intentional, controlled workflows.</p></article>
+    <article class="scard reveal"><span class="s-ic"><svg class="ic"><use href="#i-key"/></svg></span><h3>Secure authentication</h3><p>Help ensure only authorised people can enter the system.</p></article>
+  </div>
+</section>
+
+<!-- INTEGRATIONS -->
+<section class="section integrations" id="integrations">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Integrations</span>
+      <h2>Connected to the way<br><em>your clinic works.</em></h2>
+      <p>Plug Clinicforce into the tools around your clinic. Availability depends on your setup, so we'll confirm what fits during your demo.</p>
+    </div>
+    <div class="int-grid">
+      <div class="int reveal"><span><svg class="ic"><use href="#i-mail"/></svg></span><b>Messaging</b><small>SMS and email reminders</small></div>
+      <div class="int reveal"><span><svg class="ic"><use href="#i-flask"/></svg></span><b>Laboratories</b><small>Reports into the record</small></div>
+      <div class="int reveal"><span><svg class="ic"><use href="#i-card"/></svg></span><b>Payments</b><small>Collect and reconcile</small></div>
+      <div class="int reveal"><span><svg class="ic"><use href="#i-calendar"/></svg></span><b>Calendars</b><small>Sync team schedules</small></div>
+      <div class="int reveal"><span><svg class="ic"><use href="#i-pill"/></svg></span><b>Pharmacy</b><small>Send prescriptions on</small></div>
+      <div class="int reveal"><span><svg class="ic"><use href="#i-video"/></svg></span><b>Telehealth</b><small>Remote consultations</small></div>
+      <div class="int reveal"><span><svg class="ic"><use href="#i-image"/></svg></span><b>Imaging</b><small>Scans alongside notes</small></div>
+      <div class="int reveal"><span><svg class="ic"><use href="#i-book"/></svg></span><b>Accounting</b><small>Clean financial export</small></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS / USE CASES -->
+<section class="section cases" id="cases">
+  <div class="wrap">
+    <div class="sec-head center reveal">
+      <span class="eyebrow">Use cases</span>
+      <h2>Built for real<br><em>clinic workflows.</em></h2>
+      <p>Illustrative scenarios of how teams can work with Clinicforce. Customer stories will appear here as clinics go live.</p>
+    </div>
+    <div class="case-grid">
+      <figure class="case reveal"><div class="stars" aria-hidden="true">★★★★★</div><blockquote>“A calmer front desk. Patients are booked, registered and reminded without a single duplicate entry.”</blockquote><figcaption><span class="av a2">FD</span><div><b>Front desk team</b><small>Illustrative use case</small></div></figcaption></figure>
+      <figure class="case reveal"><div class="stars" aria-hidden="true">★★★★★</div><blockquote>“A more informed consultation. Doctors see history, reports and prescriptions in one patient profile.”</blockquote><figcaption><span class="av a1">DR</span><div><b>Consulting doctor</b><small>Illustrative use case</small></div></figcaption></figure>
+      <figure class="case reveal"><div class="stars" aria-hidden="true">★★★★★</div><blockquote>“Continuity beyond the visit. The team tracks every follow-up without rebuilding the patient story.”</blockquote><figcaption><span class="av a3">CM</span><div><b>Clinic manager</b><small>Illustrative use case</small></div></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="demo">
+  <div class="wrap">
+    <div class="cta-card reveal">
+      <span class="orb o3" aria-hidden="true"></span>
+      <h2>Ready to simplify <em>patient care?</em></h2>
+      <p>See how Clinicforce can connect your team, your workflows and every patient's story.</p>
+      <a class="btn btn-light btn-lg" href="mailto:hello@clinicforce.example?subject=Book%20a%20Demo">Book a Demo <svg class="ic"><use href="#i-arrow"/></svg></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="#top"><span class="brand-mark"><svg class="ic"><use href="#i-activity"/></svg></span> Clinicforce</a>
+      <p>Connected clinic management. Less admin, more care for your team and your patients.</p>
+    </div>
+    <div><h4>Product</h4><a href="#features">Features</a><a href="#screens">Product screens</a><a href="#journey">Patient journey</a><a href="#roles">Roles</a></div>
+    <div><h4>Trust</h4><a href="#security">Security</a><a href="#integrations">Integrations</a><a href="#cases">Use cases</a></div>
+    <div><h4>Company</h4><a href="#demo">Book a Demo</a><a href="#top">Privacy policy</a><a href="#top">Terms</a></div>
+  </div>
+  <div class="wrap foot-bottom"><span>© 2026 Clinicforce. All rights reserved.</span><span>Illustrations show sample data.</span></div>
+</footer>
+
+<script src="shader-art.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
