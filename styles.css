@@ -423,3 +423,10 @@ h1 em,h2 em,h3 em{background:linear-gradient(100deg,#C95A25,#E8743B);-webkit-bac
 .security .shader-bg,.cta .shader-bg{-webkit-mask-image:none;mask-image:none}
 [data-shader]>.wrap,[data-shader]>.cta-card{position:relative;z-index:1}
 .cta[data-shader] .shader-bg{opacity:.8}
+
+/* Fix: keep hero content above shader + grain */
+.hero-bg{z-index:0}
+.hero::after{z-index:0}
+.hero>.wrap,.hero-visual{position:relative;z-index:2}
+.hero-visual .browser{background:#fff}
+@media (max-width:620px){.browser::after{height:34%}.browser{max-height:380px}}
