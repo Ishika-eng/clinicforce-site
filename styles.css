@@ -381,3 +381,9 @@ h1 em,h2 em,h3 em{background:linear-gradient(100deg,#C95A25,#E8743B);-webkit-bac
   .foot-bottom{flex-direction:column}
   .donut-wrap{flex-direction:column;align-items:flex-start}
 }
+
+/* Bridge between Problem and Solution: tighter spacing + connector line */
+.bring::after{content:"";display:block;width:2px;height:72px;margin:32px auto 0;border-radius:2px;background:linear-gradient(180deg,var(--teal-d),transparent)}
+.problem{padding-bottom:0}
+.solution{padding-top:56px}
+@media (max-width:620px){.bring::after{height:48px;margin-top:22px}.solution{padding-top:32px}}
